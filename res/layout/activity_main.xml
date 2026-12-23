@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/bg_page" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/headerMain" android:background="@color/bg_page" android:paddingLeft="18.0dp" android:paddingTop="10.0dp" android:paddingRight="14.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="23.0sp" android:textStyle="bold" android:textColor="@color/text_primary" android:fontFamily="sans-serif-medium" android:letterSpacing="-0.03" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_name" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/text_muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/creator_credit" />
+        </LinearLayout>
+        <ImageButton android:id="@id/btnSpeakTotal" android:background="@drawable/bg_icon_circle" android:padding="13.0dp" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_speaker" android:contentDescription="Total Hisaab Suno" />
+        <ImageButton android:id="@id/btnSettings" android:background="@drawable/bg_icon_circle" android:padding="13.0dp" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginLeft="6.0dp" android:src="@drawable/ic_settings" android:contentDescription="Settings" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_hero_dark" android:paddingLeft="16.0dp" android:paddingTop="14.0dp" android:paddingRight="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="14.0dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+            <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#94a3b8" android:letterSpacing="0.08" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="HISAAB SUMMARY" android:layout_weight="1.0" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="42.0dp" android:layout_height="3.0dp">
+                <View android:background="#0066b1" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+                <View android:background="#1c69d4" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+                <View android:background="#533afd" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:background="@drawable/bg_hero_inner_tile" android:paddingLeft="14.0dp" android:paddingTop="12.0dp" android:paddingRight="14.0dp" android:paddingBottom="12.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginRight="6.0dp" android:layout_weight="1.0">
+                <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#94a3b8" android:letterSpacing="0.04" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LENE HAIN" />
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="#34d399" android:id="@id/tvTotalGet" android:fontFeatureSettings="tnum" android:letterSpacing="-0.02" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="₹0" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@drawable/bg_hero_inner_tile" android:paddingLeft="14.0dp" android:paddingTop="12.0dp" android:paddingRight="14.0dp" android:paddingBottom="12.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:layout_weight="1.0">
+                <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="#94a3b8" android:letterSpacing="0.04" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DENE HAIN" />
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="#fb7185" android:id="@id/tvTotalGive" android:fontFeatureSettings="tnum" android:letterSpacing="-0.02" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="₹0" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/bg_search_box" android:paddingLeft="16.0dp" android:paddingRight="4.0dp" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginLeft="14.0dp" android:layout_marginTop="12.0dp" android:layout_marginRight="14.0dp">
+        <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_search" />
+        <EditText android:textSize="14.0sp" android:textColor="@color/text_primary" android:textColorHint="@color/text_muted" android:id="@id/etSearch" android:background="@null" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:hint="Naam ya reason search karein..." android:singleLine="true" android:layout_weight="1.0" android:inputType="text" android:imeOptions="actionSearch" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/text_muted" android:gravity="center" android:id="@id/tvClearSearch" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:text="✕" android:contentDescription="Clear search" />
+    </LinearLayout>
+    <HorizontalScrollView android:paddingLeft="14.0dp" android:paddingRight="14.0dp" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/chipAll" android:background="@drawable/bg_chip_active" android:paddingLeft="18.0dp" android:paddingRight="18.0dp" android:layout_width="wrap_content" android:layout_height="48.0dp" android:layout_marginRight="8.0dp" android:text="Sabhi" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/text_secondary" android:gravity="center" android:id="@id/chipGet" android:background="@drawable/bg_chip_inactive" android:paddingLeft="18.0dp" android:paddingRight="18.0dp" android:layout_width="wrap_content" android:layout_height="48.0dp" android:layout_marginRight="8.0dp" android:text="Lene Hain" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/text_secondary" android:gravity="center" android:id="@id/chipGive" android:background="@drawable/bg_chip_inactive" android:paddingLeft="18.0dp" android:paddingRight="18.0dp" android:layout_width="wrap_content" android:layout_height="48.0dp" android:layout_marginRight="8.0dp" android:text="Dene Hain" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/text_secondary" android:gravity="center" android:id="@id/chipClear" android:background="@drawable/bg_chip_inactive" android:paddingLeft="18.0dp" android:paddingRight="18.0dp" android:layout_width="wrap_content" android:layout_height="48.0dp" android:text="Clear (₹0)" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="18.0dp" android:paddingTop="4.0dp" android:paddingRight="18.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/text_muted" android:letterSpacing="0.08" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="CUSTOMERS" android:layout_weight="1.0" />
+        <TextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/text_muted" android:letterSpacing="0.08" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BALANCE" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_card" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginLeft="14.0dp" android:layout_marginRight="14.0dp" android:layout_marginBottom="12.0dp" android:layout_weight="1.0">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <ListView android:id="@id/lvCustomers" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@color/divider" android:dividerHeight="1.0dp" android:smoothScrollbar="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/text_muted" android:gravity="center" android:id="@id/tvEmpty" android:padding="28.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="Abhi koi udhaar entry nahi hai.\n\nNeeche Mic dabakar bolein:\n&quot;Maine Ramesh ko 500 rupaye diye doodh ke liye&quot;" android:lineSpacingExtra="5.0dp" />
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/llVoiceStatus" android:background="@drawable/bg_card" android:paddingLeft="16.0dp" android:paddingTop="4.0dp" android:paddingRight="6.0dp" android:paddingBottom="4.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:layout_marginRight="14.0dp" android:layout_marginBottom="8.0dp">
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/primary" android:id="@id/tvVoiceStatusText" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Bol rahe hain... 00:00" android:layout_weight="1.0" />
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/red" android:gravity="center" android:id="@id/btnCancelVoice" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:minWidth="48.0dp" android:minHeight="48.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cancel" />
+    </LinearLayout>
+    <View android:background="@color/divider" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/bottomBarMain" android:background="@color/bg_card" android:paddingLeft="14.0dp" android:paddingTop="10.0dp" android:paddingRight="14.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btnVoiceRecord" android:background="@drawable/bg_pill_blue" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:focusable="true" android:clickable="true" android:layout_width="0.0dp" android:layout_height="48.0dp" android:layout_weight="1.0">
+            <ImageView android:id="@id/ivMicIcon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_mic" />
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffff" android:id="@id/tvVoiceBtnLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="Bolkar Entry Karein" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btnManualAdd" android:background="@drawable/bg_pill_outline" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="48.0dp" android:layout_marginLeft="10.0dp">
+            <ImageView android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/ic_plus" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="Manual" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

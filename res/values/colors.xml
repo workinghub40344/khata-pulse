@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#533afd</color>
+    <color name="amber">#b45309</color>
+    <color name="amber_bg">#fffbeb</color>
+    <color name="bg_card">#ffffff</color>
+    <color name="bg_page">#f5f5f7</color>
+    <color name="bg_table_header">#fafafa</color>
+    <color name="divider">#e6e6eb</color>
+    <color name="green">#059669</color>
+    <color name="green_bg">#ecfdf5</color>
+    <color name="primary">#1c69d4</color>
+    <color name="primary_dark">#141b24</color>
+    <color name="primary_light">#eef4fc</color>
+    <color name="red">#dc2626</color>
+    <color name="red_bg">#fef2f2</color>
+    <color name="text_muted">#6e6e73</color>
+    <color name="text_primary">#1d1d1f</color>
+    <color name="text_secondary">#3c3c43</color>
+</resources>

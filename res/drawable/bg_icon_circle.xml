@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:insetLeft="4.0dp" android:insetTop="4.0dp" android:insetRight="4.0dp" android:insetBottom="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ripple android:color="#1a1d1d1f">
+        <item>
+            <shape android:shape="oval">
+                <solid android:color="@color/bg_card" />
+                <stroke android:width="1.0dp" android:color="@color/divider" />
+            </shape>
+        </item>
+    </ripple>
+</inset>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="35" android:compileSdkVersionCodename="15" package="com.khatapulse.app" platformBuildVersionCode="35" platformBuildVersionName="15">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.READ_SMS"/>
+    <uses-permission android:name="android.permission.RECEIVE_SMS"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE"/>
+        </intent>
+        <package android:name="com.whatsapp"/>
+        <package android:name="com.whatsapp.w4b"/>
+    </queries>
+    <application android:allowBackup="false" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name=".UdhaarApp" android:roundIcon="@mipmap/ic_launcher" android:supportsRtl="true" android:theme="@style/AppTheme" android:usesCleartextTraffic="false">
+        <activity android:exported="true" android:name=".MainActivity" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name=".CustomerDetailActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:name=".SettingsActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name=".AppLockActivity" android:windowSoftInputMode="stateAlwaysVisible|adjustResize"/>
+        <activity android:exported="false" android:name=".EmiTrackerActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:name=".CreditCardActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:name=".CardDetailActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:exported="false" android:name=".LoanDetailActivity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <receiver android:exported="true" android:name=".pulse.SmsSpendReceiver" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="999">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name=".pulse.DailyReminderReceiver"/>
+        <receiver android:exported="false" android:name=".pulse.ReasonReplyReceiver"/>
+        <receiver android:exported="true" android:name=".pulse.BootReminderReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:fillViewport="true" android:background="@color/bg_page" android:padding="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:background="@drawable/bg_speaker_btn" android:padding="14.0dp" android:layout_width="56.0dp" android:layout_height="56.0dp" android:src="@drawable/ic_lock" android:contentDescription="Lock" />
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/text_primary" android:letterSpacing="-0.02" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:text="Udhaar Khata Lock" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/text_muted" android:gravity="center" android:id="@id/tvLockSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="Apna 4-digit PIN daalein ya Fingerprint lagayein" />
+            <EditText android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/text_primary" android:gravity="center" android:id="@id/etLockPin" android:background="@drawable/bg_search_box" android:fontFeatureSettings="tnum" android:layout_width="196.0dp" android:layout_height="54.0dp" android:layout_marginTop="20.0dp" android:hint="• • • •" android:maxLength="4" android:inputType="numberPassword" android:letterSpacing="0.35" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/red" android:id="@id/tvLockError" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/btnUnlockPin" android:background="@drawable/bg_pill_blue" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="16.0dp" android:text="PIN se Kholein" />
+            <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/text_primary" android:gravity="center" android:id="@id/btnUseFingerprint" android:background="@drawable/bg_pill_outline" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="10.0dp" android:text="Fingerprint se Kholein" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,11 @@
+build/
+build_cls/
+build_dex/
+build_stub/
+dist/
+original/
+*.apk
+*.idsig
+*.keystore
+*.jks
+.DS_Store

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="16.0dp" android:paddingTop="12.0dp" android:paddingRight="10.0dp" android:paddingBottom="12.0dp" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingRight="6.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.45">
+        <TextView android:textSize="11.0sp" android:textColor="@color/text_muted" android:id="@id/tvTxDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="03 Dec • 12:30 PM" />
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="@color/text_primary" android:ellipsize="end" android:id="@id/tvTxReason" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Doodh aur chini" android:maxLines="2" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/primary" android:id="@id/tvTxRunningBal" android:fontFeatureSettings="tnum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="Bal: ₹500 Lene" />
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/red" android:gravity="end" android:id="@id/tvTxGave" android:fontFeatureSettings="tnum" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="₹500" android:layout_weight="0.75" />
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/green" android:gravity="end" android:id="@id/tvTxReceived" android:paddingRight="6.0dp" android:fontFeatureSettings="tnum" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="-" android:layout_weight="0.75" />
+    <ImageButton android:id="@id/btnTxSpeak" android:background="@drawable/bg_speaker_btn" android:padding="13.0dp" android:focusable="false" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_speaker" android:contentDescription="Entry Suno" />
+</LinearLayout>
